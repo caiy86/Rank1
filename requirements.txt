@@ -1,0 +1,13 @@
+# Core dependency for all optimizers/benchmarks.
+# Prefer installing torch from the official PyTorch index for your CUDA/CPU setup:
+# https://pytorch.org/get-started/locally/
+torch>=2.1.0
+
+# NLP benchmark stack (benchmarks/run_roberta_glue.py)
+transformers>=4.40.0
+datasets>=2.18.0
+evaluate>=0.4.1
+scikit-learn>=1.3.0
+
+# Test runner for local tests
+pytest>=7.4.0

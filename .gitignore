@@ -1,0 +1,7 @@
+__pycache__/
+benchmarks
+tests/
+wandb/
+.codex
+old/
+results/
