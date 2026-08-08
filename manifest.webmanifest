@@ -1,0 +1,19 @@
+{
+  "name": "琪时",
+  "short_name": "琪时",
+  "description": "清新工时打卡与每日心语",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F2FAF6",
+  "theme_color": "#F2FAF6",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
